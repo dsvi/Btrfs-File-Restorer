@@ -11,7 +11,6 @@ plugins {
 
 repositories {
     mavenCentral()
-    maven("https://maven.pkg.jetbrains.space/public/p/compose/dev")
     google()
 }
 
@@ -40,7 +39,7 @@ compose.desktop {
             outputBaseDir.set(project.rootDir.resolve("out"))
             targetFormats(TargetFormat.AppImage, TargetFormat.Rpm, TargetFormat.Deb)
             packageName = "btrfs-file-restorer"
-            packageVersion = "1.0.3"
+            packageVersion = "1.0.4"
             description = "Restores files from unmountable btrfs filesystem"
             linux {
                 iconFile.set(File("btrfs-file-restorer.png"))
